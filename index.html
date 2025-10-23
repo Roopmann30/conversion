@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weight Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚖️ Weight Converter</h1>
+    <p class="subtitle">Convert between kg, g, mg, ton, lb, and oz easily</p>
+
+    <form id="converterForm">
+      <input type="number" id="value" placeholder="Enter value" required>
+
+      <div class="select-group">
+        <div class="select-box">
+          <label>From</label>
+          <select id="fromUnit" required>
+            <option value="kg">Kilograms</option>
+            <option value="g">Grams</option>
+            <option value="mg">Milligrams</option>
+            <option value="ton">Tons</option>
+            <option value="lb">Pounds</option>
+            <option value="oz">Ounces</option>
+          </select>
+        </div>
+        <div class="select-box">
+          <label>To</label>
+          <select id="toUnit" required>
+            <option value="kg">Kilograms</option>
+            <option value="g">Grams</option>
+            <option value="mg">Milligrams</option>
+            <option value="ton">Tons</option>
+            <option value="lb">Pounds</option>
+            <option value="oz">Ounces</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Convert</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
